@@ -3,37 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Stable Schizophrenia on Multiple Medications | Clinical Reasoning Series</title>
 
 <style>
+
 body{
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:20px;
+    color:#222;
     line-height:1.7;
+}
+
+.container{
     max-width:1000px;
     margin:auto;
-    padding:20px;
-    background:#f4f6f9;
-    color:#222;
 }
 
 header{
     background:#1f2937;
     color:white;
-    padding:40px 20px;
+    padding:40px 25px;
     text-align:center;
     border-radius:12px;
 }
 
-h1,h2,h3{
-    color:#1f2937;
+header h1{
+    margin-bottom:10px;
 }
 
 .card{
     background:white;
+    margin-top:20px;
     padding:25px;
-    margin:20px 0;
     border-radius:12px;
     box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#1f2937;
+    margin-top:0;
+}
+
+.author-card{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.author-image{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #e5e7eb;
+}
+
+.author-content{
+    flex:1;
+    min-width:250px;
 }
 
 table{
@@ -42,7 +73,7 @@ table{
     margin-top:15px;
 }
 
-th,td{
+th, td{
     border:1px solid #ddd;
     padding:12px;
     text-align:left;
@@ -52,6 +83,17 @@ th{
     background:#e5e7eb;
 }
 
+.highlight{
+    background:#eef7ff;
+    border-left:5px solid #2563eb;
+    padding:15px;
+    border-radius:8px;
+}
+
+ul{
+    padding-left:22px;
+}
+
 .footer{
     text-align:center;
     margin-top:40px;
@@ -59,33 +101,82 @@ th{
     font-size:14px;
 }
 
-.highlight{
-    background:#eef7ff;
-    padding:15px;
-    border-left:5px solid #2563eb;
-    border-radius:8px;
+@media(max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    .author-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .author-image{
+        width:140px;
+        height:140px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
 }
+
 </style>
 </head>
 
 <body>
 
+<div class="container">
+
 <header>
     <h1>Stable Schizophrenia on Multiple Medications</h1>
-    <p>Clinical Reasoning Series for Medical Students & Junior Doctors</p>
+    <p>Clinical Reasoning Series</p>
 </header>
 
+<div class="card author-card">
+
+    <img
+    src="https://i.ibb.co/Wvk1qLDZ/IMG-20260522-WA0003.jpg"
+    alt="Dr. Hamid Fazal"
+    class="author-image">
+
+    <div class="author-content">
+
+        <h2>About the Author</h2>
+
+        <p>
+        <strong>Dr. Hamid Fazal, MBBS, MD (USA), PGD (Nutrition)</strong>
+        is a physician with experience in chronic disease management,
+        mental health, and community-based care. His work includes ICU medicine,
+        CKD and dialysis services, and leadership of outpatient care for patients
+        with chronic kidney disease, diabetes, and hypertension.
+        </p>
+
+        <p>
+        He is also involved in psychiatric and neurodevelopmental outreach services,
+        with academic interests in neuropsychiatry, cognitive aging, dementia,
+        nutrition in chronic disease, and the psychiatric manifestations of
+        medical illnesses.
+        </p>
+
+    </div>
+
+</div>
+
 <div class="card">
+
 <h2>Clinical Scenario</h2>
 
 <p>
-A 32-year-old man with chronic schizophrenia has remained clinically stable for
-the past 18 months. He has no active hallucinations, delusions, aggression,
-or behavioral disturbances. Residual negative symptoms such as social withdrawal
-and reduced motivation persist.
+A 32-year-old man with chronic schizophrenia has remained clinically stable
+for the past 18 months. He has no active hallucinations, delusions,
+aggression, or behavioral disturbances. Residual negative symptoms such as
+social withdrawal and reduced motivation persist.
 </p>
 
-<p><strong>Current Medications:</strong></p>
+<p><strong>Current Medications</strong></p>
 
 <ul>
 <li>Quetiapine 600 mg/day</li>
@@ -93,60 +184,67 @@ and reduced motivation persist.
 <li>Clonazepam 2 mg/day</li>
 <li>Procyclidine 10 mg/day</li>
 </ul>
+
 </div>
 
 <div class="card">
-<h2>Understanding the Medication Regimen</h2>
+
+<h2>Medication Overview</h2>
 
 <table>
+
 <tr>
 <th>Medication</th>
-<th>Primary Purpose</th>
+<th>Purpose</th>
 </tr>
 
 <tr>
 <td>Quetiapine</td>
-<td>Control of hallucinations, delusions, and psychotic symptoms.</td>
+<td>Primary antipsychotic for hallucinations, delusions and psychotic symptoms.</td>
 </tr>
 
 <tr>
 <td>Valproate</td>
-<td>Management of aggression, irritability, impulsivity, and mood instability.</td>
+<td>Behavioral and mood stabilization, particularly aggression and impulsivity.</td>
 </tr>
 
 <tr>
 <td>Clonazepam</td>
-<td>Reduction of anxiety, agitation, restlessness, and sleep disturbance.</td>
+<td>Management of anxiety, agitation, restlessness and insomnia.</td>
 </tr>
 
 <tr>
 <td>Procyclidine</td>
 <td>Treatment or prevention of extrapyramidal side effects (EPS).</td>
 </tr>
+
 </table>
+
 </div>
 
 <div class="card">
-<h2>Why Quetiapine 600 mg?</h2>
+
+<h2>Quetiapine 600 mg/day</h2>
 
 <p>
-Quetiapine is the principal antipsychotic medication in this regimen.
-For schizophrenia, therapeutic doses commonly range between
-300–800 mg daily.
+Quetiapine is the principal antipsychotic in this regimen. Therapeutic doses
+for schizophrenia commonly range between 300–800 mg daily.
 </p>
 
 <p>
-A dose of 600 mg/day falls comfortably within the accepted therapeutic range
-and is considered a standard maintenance dose for many patients.
+A dose of 600 mg/day falls within the standard therapeutic range and is
+commonly used as a maintenance dose in stable patients.
 </p>
+
 </div>
 
 <div class="card">
-<h2>Why Add Valproate?</h2>
+
+<h2>Why Valproate?</h2>
 
 <p>
 Valproate is not primarily used to treat hallucinations or delusions.
-Instead, psychiatrists may add it when schizophrenia is accompanied by:
+Instead, it is often added when schizophrenia is accompanied by:
 </p>
 
 <ul>
@@ -157,35 +255,39 @@ Instead, psychiatrists may add it when schizophrenia is accompanied by:
 </ul>
 
 <p>
-Its role is often behavioral stabilization rather than direct antipsychotic action.
+Its role is behavioral stabilization rather than direct antipsychotic action.
 </p>
+
 </div>
 
 <div class="card">
+
 <h2>Why Clonazepam 2 mg?</h2>
 
 <p>
-Clonazepam is a benzodiazepine used for anxiety, agitation, tension,
-and sleep difficulties.
+Clonazepam is a benzodiazepine frequently used for anxiety, agitation,
+tension, restlessness, and sleep difficulties.
 </p>
 
 <p>
-Many students assume doses above 0.5 mg are excessive. In reality,
-psychiatric dosing frequently ranges from 0.5 mg to 2 mg daily,
-and sometimes higher depending on clinical needs.
+While many learners associate benzodiazepines with low doses such as
+0.5 mg daily, psychiatric dosing commonly ranges from 0.5–2 mg/day and
+sometimes higher when clinically justified.
 </p>
 
 <p>
-Therefore, a dose of 2 mg/day may be clinically reasonable if symptoms
-such as anxiety, agitation, or insomnia persist despite antipsychotic treatment.
+Therefore, 2 mg/day may represent a reasonable maintenance dose in a patient
+who benefits from anxiolytic and sedative effects.
 </p>
+
 </div>
 
 <div class="card">
+
 <h2>Why Procyclidine?</h2>
 
 <p>
-Antipsychotic medications may produce extrapyramidal side effects (EPS),
+Antipsychotic medications can cause extrapyramidal side effects (EPS),
 including:
 </p>
 
@@ -193,30 +295,29 @@ including:
 <li>Tremor</li>
 <li>Rigidity</li>
 <li>Dystonia</li>
-<li>Drug-induced parkinsonism</li>
+<li>Drug-induced Parkinsonism</li>
 </ul>
 
 <p>
 Procyclidine is prescribed to reduce or prevent these adverse effects.
 </p>
+
 </div>
 
 <div class="card">
-<h2>Is This Polypharmacy?</h2>
 
-<p>
-Yes, but not all polypharmacy is inappropriate.
-</p>
+<h2>Understanding Polypharmacy</h2>
 
 <div class="highlight">
-<strong>Clinical Principle:</strong><br>
-Polypharmacy becomes rational when each medication addresses a distinct
-clinical problem rather than duplicating another drug's function.
+Polypharmacy is not necessarily irrational. A medication regimen becomes
+reasonable when each drug targets a distinct clinical problem rather than
+duplicating the role of another medication.
 </div>
 
 <br>
 
 <table>
+
 <tr>
 <th>Drug</th>
 <th>Target Symptom</th>
@@ -229,7 +330,7 @@ clinical problem rather than duplicating another drug's function.
 
 <tr>
 <td>Valproate</td>
-<td>Behavioral and mood stabilization</td>
+<td>Mood and behavioral stabilization</td>
 </tr>
 
 <tr>
@@ -239,18 +340,22 @@ clinical problem rather than duplicating another drug's function.
 
 <tr>
 <td>Procyclidine</td>
-<td>Extrapyramidal side effects</td>
+<td>Extrapyramidal symptoms</td>
 </tr>
+
 </table>
+
 </div>
 
 <div class="card">
+
 <h2>Monitoring Considerations</h2>
 
 <table>
+
 <tr>
 <th>Medication</th>
-<th>Important Monitoring</th>
+<th>Monitoring</th>
 </tr>
 
 <tr>
@@ -260,7 +365,7 @@ clinical problem rather than duplicating another drug's function.
 
 <tr>
 <td>Valproate</td>
-<td>CBC, liver function tests, weight</td>
+<td>CBC, liver function tests, body weight</td>
 </tr>
 
 <tr>
@@ -272,26 +377,44 @@ clinical problem rather than duplicating another drug's function.
 <td>Procyclidine</td>
 <td>Dry mouth, constipation, urinary retention</td>
 </tr>
+
 </table>
+
 </div>
 
 <div class="card">
+
 <h2>Key Learning Points</h2>
 
 <ul>
-<li>Stable schizophrenia patients are often maintained on the regimen that provides sustained control.</li>
-<li>Quetiapine 600 mg/day is a standard therapeutic dose.</li>
-<li>Valproate is commonly used for behavioral stabilization rather than direct treatment of psychosis.</li>
-<li>Clonazepam 2 mg/day may be clinically appropriate in selected patients.</li>
-<li>Procyclidine is prescribed for extrapyramidal symptom management.</li>
-<li>Not all psychiatric polypharmacy is irrational; the clinical purpose of each medication must be evaluated individually.</li>
+<li>Stable schizophrenia patients are frequently maintained on the regimen that provides sustained symptom control.</li>
+
+<li>Quetiapine 600 mg/day is a standard therapeutic antipsychotic dose.</li>
+
+<li>Valproate is often prescribed for behavioral stabilization rather than direct treatment of psychosis.</li>
+
+<li>Clonazepam 2 mg/day can be a rational psychiatric dose depending on symptom burden.</li>
+
+<li>Procyclidine is commonly used for prevention or treatment of extrapyramidal symptoms.</li>
+
+<li>The clinical purpose of each medication should be evaluated before labeling a regimen as inappropriate polypharmacy.</li>
+
 </ul>
+
 </div>
 
 <div class="footer">
+
 <p>
-Clinical Reasoning Series • Educational Resource Only • Not Medical Advice
+Prepared by Dr. Hamid Fazal
 </p>
+
+<p>
+Clinical Reasoning Series • Educational Purposes Only • Not Medical Advice
+</p>
+
+</div>
+
 </div>
 
 </body>
